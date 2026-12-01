@@ -1,0 +1,93 @@
+# ===============================
+# Environnements Python
+# ===============================
+rna/
+rna/
+.rna/
+
+# ===============================
+# Cache Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Modèles IA téléchargés
+# ===============================
+# Hugging Face cache
+.cache/
+huggingface/
+.huggingface/
+
+# Modèles entraînés
+models/*.bin
+models/*.pt
+models/*.pth
+models/*.safetensors
+
+# Checkpoints
+checkpoints/
+runs/
+outputs/
+
+# ===============================
+# Données volumineuses
+# ===============================
+dataset/
+datasets/
+data/
+
+# Images de test volumineuses
+images/*
+!images/demo.png
+
+# ===============================
+# Résultats générés
+# ===============================
+results/
+generated/
+*.json
+*.csv
+
+# ===============================
+# Configuration locale
+# ===============================
+.env
+.env.*
+*.local
+
+# ===============================
+# Systèmes d'exploitation
+# ===============================
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# macOS
+.DS_Store
+
+# ===============================
+# IDE
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Cache Hugging Face / Transformers
+# ===============================
+hf_cache/
+transformers_cache/rna.zip
